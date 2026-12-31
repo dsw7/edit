@@ -68,7 +68,7 @@ function! s:write_error_to_prompt(error) abort
 endfunction
 
 function! s:check_if_should_exit(user_input) abort
-  return index(['quit', 'q', 'exit'], a:user_input) >= 0
+  return index(['quit', 'q', 'exit'], trim(a:user_input)) >= 0
 endfunction
 
 function! s:handle_submission(user_input) abort
